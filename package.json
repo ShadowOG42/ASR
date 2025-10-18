@@ -1,0 +1,23 @@
+{
+  "name": "nepaliasr",
+  "version": "1.0.0",
+  "description": "Nepali Speech-to-Text Converter is a simple web application that allows users to convert their Nepali speech into text. The app records your voice and provides the transcription in real time.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yogendrabaskota/NepaliASR.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yogendrabaskota/NepaliASR/issues"
+  },
+  "homepage": "https://github.com/yogendrabaskota/NepaliASR#readme",
+  "dependencies": {
+    "flask": "^0.2.10"
+  }
+}
